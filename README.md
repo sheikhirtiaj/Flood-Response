@@ -1,14 +1,24 @@
 # Flood-Response
-**An Upazila-Level Flood Information and Response Platform for Bangladesh**
+**A Mobile-Based Upazila-Level Flood Information and Response Platform for Bangladesh**
 
 ## Overview
-Flood-Response is a Design Project-I (DP-I) initiative to improve last-mile flood information and emergency coordination in Bangladesh. The pilot focuses on Islampur Upazila, Jamalpur. It aims to bring official river-level forecasts, weather warnings, and verified community reports into one accessible platform.
+Flood-Response is a Design Project-I (DP-I) initiative focused on improving last-mile flood information and emergency coordination in Bangladesh. The project aims to develop a user-friendly mobile application initially targeting Islampur Upazila, Jamalpur. It brings official river-level forecasts, weather warnings, and verified community reports together in one accessible platform.
 
 ## Objectives
-- Present official flood and weather updates with clear source information.
-- Provide simple, location-based flood alerts.
-- Collect and verify reports about flooding, blocked roads, and embankment damage.
-- Display shelter information and support safer evacuation decisions.
+- Provide official flood and weather updates with clear source information.
+- Deliver location-based flood alerts and emergency notifications.
+- Allow residents to report flooding, blocked roads, and embankment damage.
+- Enable volunteers to verify community reports.
+- Display nearby shelters and safe-route information to support evacuation decisions.
+- Help local authorities coordinate emergency responses.
+
+## Key Features
+- Real-time flood and weather information.
+- Location-based alerts and notifications.
+- Community-based flood reporting with photo and GPS location.
+- Volunteer report verification.
+- Shelter availability and safe-route information.
+- Emergency preparedness checklists.
 
 ## Official Data Sources
 - **BWDB:** River-level and rainfall observations.
@@ -16,10 +26,10 @@ Flood-Response is a Design Project-I (DP-I) initiative to improve last-mile floo
 - **BMD:** Weather forecasts and meteorological warnings.
 
 ## Planned Technology
-React, Python FastAPI, PostgreSQL/PostGIS, Leaflet, and OpenStreetMap.
+React Native (mobile frontend), Python FastAPI (backend), PostgreSQL/PostGIS (database), and OpenStreetMap (mapping and location services).
 
 ## Project Status
-Currently in planning and official data collection. Integrations and features will be implemented and tested incrementally. This repository will contain the application code, documentation, database design, and tests.
+Currently in the planning and development preparation phase. The mobile application will be developed and tested incrementally, starting with the pilot area of Islampur Upazila.
 
 ## Team
 Arian Abedin · Sheikh Irtiaz Ahmed · Asif Al Azad
