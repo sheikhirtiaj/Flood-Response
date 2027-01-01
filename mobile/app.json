@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Flood-Response",
+    "slug": "flood-response",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "org.floodresponse.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "org.floodresponse.mobile"
+    }
+  }
+}

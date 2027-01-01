@@ -1,0 +1,16 @@
+export const colors = {
+  navy: "#102A43",
+  blue: "#1769AA",
+  blueLight: "#E8F2FB",
+  teal: "#087E8B",
+  tealLight: "#E4F5F4",
+  ink: "#172B4D",
+  muted: "#627D98",
+  background: "#F4F7FA",
+  surface: "#FFFFFF",
+  border: "#D9E2EC",
+  warning: "#9A6700",
+  warningLight: "#FFF4D6",
+  success: "#237A57",
+  danger: "#B42318",
+};
