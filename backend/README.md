@@ -30,6 +30,24 @@ docker compose logs -f api
 
 The development console delivery adapter is not an SMS service. Configure a real SMS provider before using this flow outside development.
 
+## Roles and protected user endpoints
+
+Roles: `resident`, `volunteer`, and `admin`.
+
+- `GET /api/v1/users/me` — authenticated user's profile.
+- `GET /api/v1/users/` — admin-only user listing.
+- `PATCH /api/v1/users/{user_id}/role` — admin-only role assignment.
+
+Public registration always creates a `resident`. Users cannot select `volunteer` or `admin` during registration.
+
+To bootstrap the first administrator after the database migration has completed, run:
+
+```powershell
+docker compose exec api python -m scripts.create_admin --phone 01XXXXXXXXX --name "Project Admin"
+```
+
+This is a local operator command, not a public endpoint. Protect access to the machine and database.
+
 ## Tests
 
 From the `backend` directory:
