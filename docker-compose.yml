@@ -25,7 +25,13 @@ services:
     environment:
       APP_ENV: ${APP_ENV:-development}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8081,http://127.0.0.1:8081}
-      DATABASE_URL: postgresql://${POSTGRES_USER:-flood_user}:${POSTGRES_PASSWORD:-change-this-local-password}@db:5432/${POSTGRES_DB:-flood_response}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-flood_user}:${POSTGRES_PASSWORD:-change-this-local-password}@db:5432/${POSTGRES_DB:-flood_response}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-dev-only-secret-change-this-before-deployment-32chars}
+      OTP_PEPPER: ${OTP_PEPPER:-dev-only-otp-pepper-change-this-before-deployment}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-60}
+      OTP_EXPIRE_MINUTES: ${OTP_EXPIRE_MINUTES:-5}
+      OTP_MAX_ATTEMPTS: ${OTP_MAX_ATTEMPTS:-5}
+      OTP_RESEND_COOLDOWN_SECONDS: ${OTP_RESEND_COOLDOWN_SECONDS:-60}
     ports:
       - "${API_PORT:-8000}:8000"
     volumes:
@@ -33,7 +39,7 @@ services:
     depends_on:
       db:
         condition: service_healthy
-    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
 
 volumes:
   postgres_data:
